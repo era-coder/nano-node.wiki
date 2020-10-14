@@ -1,5 +1,5 @@
 Welcome to the NBTC wiki!
-NBTC is trying to get back what was satoshis goal, a peer to peer cash. 
+NBTC is trying to achieve satoshi's goal, a peer to peer cash. 
 why NBTC as a cash system? and not BTC
 NBTC is fast, feeless, and clean not to mention it is decentralized.
 why not use Nano?
